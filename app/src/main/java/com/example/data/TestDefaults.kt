@@ -1,0 +1,8 @@
+package com.example.data
+
+object TestDefaults {
+    // TODO(before-release): replace test keys
+    const val RD_KEY = "HNR2RHUY4K6JYXNFJCB4QXAJ57TKDQKTQOPYEXZ2VANQO7TN5YJQ"
+    const val STASHDB_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiIwMTlmYmRlYi00MDRlLTdjYmMtOTFhNy00YTA4MjhjMTQ5ZjQiLCJzdWIiOiJBUElLZXkiLCJpYXQiOjE3ODU1OTc3Mzl9.J9ojzjsBP8sBOLZNUACF94EWwren89ql8TDcW3gT7WY"
+    const val JAVSTASH_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiIwMTlmYzhiNy1mMTI4LTcxZjMtYWJmMC01YzgzYWRmMjdiYzQiLCJzdWIiOiJBUElLZXkiLCJpYXQiOjE3ODU3Nzg5MjV9.-9y0jWg4AftxarnFxWO_PwA0H_aOc_rMHUoqgAf3Ci8"
+}

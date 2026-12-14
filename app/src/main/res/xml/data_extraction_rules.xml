@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Sample data extraction rules file; uncomment and customize as necessary.
+   See https://developer.android.com/about/versions/12/backup-restore#xml-changes
+   for details.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="supabase_sync_prefs.xml" />
+        <exclude domain="sharedpref" path="db_integrity_prefs.xml" />
+        <exclude domain="sharedpref" path="vault_prefs.xml" />
+        <exclude domain="sharedpref" path="vault_bookmarks_prefs.xml" />
+        <exclude domain="sharedpref" path="onlyhaven_saved_creators_prefs.xml" />
+        <exclude domain="sharedpref" path="onlyhaven_saved_posts_prefs.xml" />
+        <exclude domain="sharedpref" path="pawchive_saved_creators_prefs.xml" />
+        <exclude domain="sharedpref" path="pawchive_saved_posts_prefs.xml" />
+        <exclude domain="database" path="goony_database" />
+        <exclude domain="database" path="goony_database-wal" />
+        <exclude domain="database" path="goony_database-shm" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="supabase_sync_prefs.xml" />
+        <exclude domain="sharedpref" path="db_integrity_prefs.xml" />
+        <exclude domain="sharedpref" path="vault_prefs.xml" />
+        <exclude domain="sharedpref" path="vault_bookmarks_prefs.xml" />
+        <exclude domain="sharedpref" path="onlyhaven_saved_creators_prefs.xml" />
+        <exclude domain="sharedpref" path="onlyhaven_saved_posts_prefs.xml" />
+        <exclude domain="sharedpref" path="pawchive_saved_creators_prefs.xml" />
+        <exclude domain="sharedpref" path="pawchive_saved_posts_prefs.xml" />
+        <exclude domain="database" path="goony_database" />
+        <exclude domain="database" path="goony_database-wal" />
+        <exclude domain="database" path="goony_database-shm" />
+    </device-transfer>
+</data-extraction-rules>

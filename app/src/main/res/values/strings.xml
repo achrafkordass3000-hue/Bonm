@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Goony</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_directory">Directory</string>
+    <string name="nav_onlyhaven">Onlyhaven</string>
+    <string name="nav_kanime">Kanime</string>
+    <string name="nav_settings">Settings</string>
+    <string name="settings_icon_style_title">Icon Style</string>
+    <string name="settings_kanime_catalog_icons_title">Catalogue Icons</string>
+    <string name="settings_kanime_catalog_icons_subtitle">Show icons next to Kanime catalogue titles</string>
+    <string name="icon_style_outline">Outline</string>
+    <string name="icon_style_broken">Broken</string>
+    <string name="loading_logo_content_description">Goony application icon</string>
+    <string name="loading_stage_preparing">Preparing workspace…</string>
+    <string name="adjust_photo_full_hd_badge">Full HD 16:9 Crop • 1920×1080</string>
+    <string name="adjust_photo_loading_original">Loading original photo…</string>
+    <string name="adjust_photo_original_unavailable">Original photo unavailable offline</string>
+    <string name="settings_filter_scenes_section">StashDB Content</string>
+    <string name="settings_filter_hide_compilation_title">Hide Compilation</string>
+    <string name="settings_filter_hide_compilation_caption">Hide StashDB scenes with \"Compilation\" in their title across Home, Search, Actors, Studios, and Notifications.</string>
+    <string name="manhwa_title">Manhwa</string>
+    <string name="manhwa_saved_title">Saved Manhwa</string>
+    <string name="manhwa_downloads_title">Manhwa Downloads</string>
+    <string name="manhwa_search_placeholder">Search Manhwa…</string>
+</resources>

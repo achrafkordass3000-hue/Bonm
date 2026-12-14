@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Sample backup rules file; uncomment and customize as necessary.
+   See https://developer.android.com/guide/topics/data/autobackup
+   for details.
+   Note: This file is ignored for devices older than API 31
+   See https://developer.android.com/about/versions/12/backup-restore
+-->
+<full-backup-content>
+    <!-- Exclude sync state, auth tokens, and local DB so reinstalls always start cleanly unhydrated and restore from Supabase -->
+    <exclude domain="sharedpref" path="supabase_sync_prefs.xml" />
+    <exclude domain="sharedpref" path="db_integrity_prefs.xml" />
+    <exclude domain="sharedpref" path="vault_prefs.xml" />
+    <exclude domain="sharedpref" path="vault_bookmarks_prefs.xml" />
+    <exclude domain="sharedpref" path="onlyhaven_saved_creators_prefs.xml" />
+    <exclude domain="sharedpref" path="onlyhaven_saved_posts_prefs.xml" />
+    <exclude domain="sharedpref" path="pawchive_saved_creators_prefs.xml" />
+    <exclude domain="sharedpref" path="pawchive_saved_posts_prefs.xml" />
+    <exclude domain="database" path="goony_database" />
+    <exclude domain="database" path="goony_database-wal" />
+    <exclude domain="database" path="goony_database-shm" />
+</full-backup-content>
